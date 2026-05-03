@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inventario - Descarga</title>
+  <meta name="description" content="App movil de gestion de inventario con asistente IA. Descarga el APK para Android.">
+  <style>
+    :root {
+      --bg: #0f172a;
+      --fg: #e2e8f0;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --card: #1e293b;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--fg);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+    .card {
+      max-width: 540px;
+      width: 100%;
+      background: var(--card);
+      border-radius: 16px;
+      padding: 40px 32px;
+      text-align: center;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+    }
+    h1 { margin: 0 0 8px; font-size: 28px; }
+    .tagline { color: var(--muted); margin: 0 0 28px; font-size: 15px; }
+    .btn {
+      display: inline-block;
+      background: var(--accent);
+      color: #0f172a;
+      text-decoration: none;
+      padding: 14px 28px;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 16px;
+      transition: transform 0.15s, box-shadow 0.15s;
+    }
+    .btn:hover { transform: translateY(-1px); box-shadow: 0 8px 20px rgba(56, 189, 248, 0.3); }
+    .meta {
+      margin-top: 20px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .meta a { color: var(--accent); text-decoration: none; }
+    .features {
+      text-align: left;
+      margin: 28px 0 0;
+      padding: 0;
+      list-style: none;
+      font-size: 14px;
+      color: var(--muted);
+    }
+    .features li { padding: 4px 0; }
+    .features li::before { content: "→ "; color: var(--accent); }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <h1>Inventario</h1>
+    <p class="tagline">Gestion de inventario con asistente IA</p>
+    <a class="btn" href="inventario.apk" download>Descargar APK</a>
+    <ul class="features">
+      <li>Ventas, compras, creditos y lotes con FEFO</li>
+      <li>Asistente por voz y texto en espanol colombiano</li>
+      <li>Multi-tenant con roles y permisos</li>
+      <li>Modo offline con sincronizacion</li>
+    </ul>
+    <p class="meta">
+      Codigo fuente privado en <a href="https://github.com/Dertyos/Inventario">Dertyos/Inventario</a>
+    </p>
+  </main>
+</body>
+</html>
